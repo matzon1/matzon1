@@ -8,7 +8,7 @@ I build web apps end to end: the API, the frontend, the tests and the deployment
 
 A gym management app for members, memberships, payments and check-ins.
 
-Live demo · Code
+Live demo · https://sauan-fitmanager.duckdns.org
 
 Backend: .NET 10 Web API · EF Core · SQLite · FluentValidation · JWT auth
 Frontend: React · TypeScript · React Query · Zustand · Tailwind CSS
@@ -22,4 +22,4 @@ Data	SQL, SQLite
 DevOps	Docker, Linux, Caddy, Git, GitHub
 📫 Contact
 Email: matiassauandev@gmail.com
-LinkedIn: linkedin.com/in/matias-sauan
+LinkedIn: www.linkedin.com/in/matias-sauan
