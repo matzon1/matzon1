@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Matias 👋
 
-<!--
-**matzon1/matzon1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer (.NET + React) · Perth, WA · available from January 2027
 
-Here are some ideas to get you started:
+I build web apps end to end: the API, the frontend, the tests and the deployment. I have commercial experience with .NET and React, including a virtual-wallet back office and an ASP.NET-to-React migration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏋️ Featured project: FitManager
+
+A gym management app for members, memberships, payments and check-ins.
+
+Live demo · Code
+
+Backend: .NET 10 Web API · EF Core · SQLite · FluentValidation · JWT auth
+Frontend: React · TypeScript · React Query · Zustand · Tailwind CSS
+Quality: xUnit tests for controllers, validators and membership rules
+Deploy: Docker Compose on an Ubuntu server (DigitalOcean) · Caddy for HTTPS · SSH only through Tailscale
+🛠️ Tech stack
+Area	Tools
+Backend	C#, .NET, ASP.NET Core, Entity Framework Core, REST
+Frontend	React, TypeScript, JavaScript, Tailwind CSS
+Data	SQL, SQLite
+DevOps	Docker, Linux, Caddy, Git, GitHub
+📫 Contact
+Email: matiassauandev@gmail.com
+LinkedIn: linkedin.com/in/matias-sauan
