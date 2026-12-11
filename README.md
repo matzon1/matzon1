@@ -1,6 +1,6 @@
 # Hi, I'm Matias 👋
 
-**Full-stack developer (.NET + React)** · Perth, WA
+**Full-stack developer (.NET + React)** ·
 
 I build web apps end to end: the API, the frontend, the tests and the deployment.
 I have commercial experience with .NET and React, including a virtual-wallet back office and an ASP.NET-to-React migration.
